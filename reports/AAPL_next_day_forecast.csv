@@ -1,0 +1,5 @@
+Model,Current Close ($),Forecasted Close ($),Expected Change ($),Expected Return (%),Market Signal
+Linear Regression,346.12,343.54,-2.58,-0.75,Bearish 📉
+Random Forest,346.12,345.61,-0.51,-0.15,Bearish 📉
+Support Vector Regressor (SVR),346.12,345.57,-0.55,-0.16,Bearish 📉
+Gradient Boosting,346.12,346.02,-0.1,-0.03,Bearish 📉
